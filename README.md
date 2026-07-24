@@ -39,4 +39,4 @@ Follow the on-screen menu to add beneficiaries, register donors, manage inventor
 
 ---
 
-Want me to also draft a more polished version with badges, a table of contents, sample menu screenshots, or a "Future Improvements" section for the repo?
+
