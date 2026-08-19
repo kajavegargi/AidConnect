@@ -22,7 +22,7 @@ class Beneficiary
     void calculatePriority()
     {
         // Higher severity & days since aid = higher priority
-        priorityScore = (severity * 3) + (daysSinceLastAid * 2) - dependents;
+        priorityScore = (severity * 3) + (daysSinceLastAid * 2) + (dependents*1.5);
     }
 
     @Override
